@@ -1,0 +1,162 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/bbangert/routes"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-routes",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-routes"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.5.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7be7953246d82d47070057203430dd1c7ae4fb3c9aabcbf9ae9dbf966a9e6eff"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4b90789b7ef744770362d66c076d54176e8b8e65857cdde0e365141f197b6beb"
+        }
+      ],
+      "purl": "pkg:rpm/python3-routes@2.5.1-1",
+      "type": "library",
+      "version": "2.5.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b6346459a15f0cbab01a45a90c3d25caf980d4733d628b4cc1952b865125d053"
+        }
+      ],
+      "name": "Routes-2.5.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://pypi.io/packages/source/R/Routes/Routes-2.5.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Routes-2.5.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "13b47bb4f78b57f1bdc020d0965868c1991c88b5b36b800141c9040d551444ee"
+        }
+      ],
+      "name": "0001-switch-from-nose-to-pytest.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "0001-switch-from-nose-to-pytest.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-switch-from-nose-to-pytest.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "routes",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-routes"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-routes"
+        }
+      ],
+      "purl": "pkg:pypi/routes@2.5.1",
+      "type": "library",
+      "version": "2.5.1"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/bbangert/routes"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-routes",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-routes"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.5.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7be7953246d82d47070057203430dd1c7ae4fb3c9aabcbf9ae9dbf966a9e6eff"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4b90789b7ef744770362d66c076d54176e8b8e65857cdde0e365141f197b6beb"
+        }
+      ],
+      "purl": "pkg:rpm/python3-routes@2.5.1-1",
+      "type": "library",
+      "version": "2.5.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

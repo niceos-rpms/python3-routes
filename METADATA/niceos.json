@@ -1,0 +1,124 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:bbangert:routes:*:*:*:*:*:*:*:*",
+      "reason": "github bbangert/routes"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-routes:python3-routes:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-repoze-lru",
+      "python3-setuptools",
+      "python3-six",
+      "python3-webob"
+    ],
+    "Requires": [
+      "python3-repoze-lru",
+      "python3-six",
+      "python3-webob"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/routes@2.5.1",
+    "purl_rpm": "pkg:rpm/python3-routes@2.5.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "routes",
+      "version": "2.5.1"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4b90789b7ef744770362d66c076d54176e8b8e65857cdde0e365141f197b6beb",
+  "metadata_format": 2,
+  "package_dir": "python3-routes",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-routes.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Routes-2.5.1.tar.gz",
+        "gost12": "e3c6110246b0a520b676e8737e931a7b99e514878082eb1572bee0c08b06ad5f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Routes-2.5.1.tar.gz",
+        "remote_url": "https://pypi.io/packages/source/R/Routes/Routes-2.5.1.tar.gz",
+        "sha256": "b6346459a15f0cbab01a45a90c3d25caf980d4733d628b4cc1952b865125d053",
+        "size": 190905,
+        "token": "https://pypi.io/packages/source/R/Routes/Routes-2.5.1.tar.gz",
+        "wanted": "Routes-2.5.1.tar.gz"
+      },
+      {
+        "dst_name": "0001-switch-from-nose-to-pytest.patch",
+        "gost12": "13b7bc6f19ce4669294c1c84cfd2ced8a6a8794d631743bb2e8f1dcdd946bccb",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "0001-switch-from-nose-to-pytest.patch",
+        "remote_url": null,
+        "sha256": "13b47bb4f78b57f1bdc020d0965868c1991c88b5b36b800141c9040d551444ee",
+        "size": 229069,
+        "token": "0001-switch-from-nose-to-pytest.patch",
+        "wanted": "0001-switch-from-nose-to-pytest.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.5.1-1",
+    "gost12": "66e757bd3f01b0e8aec00f0f6730c47ea553b93d7d69d0400e48090d801d2b1a",
+    "license": "MIT",
+    "name_tag": "python3-routes",
+    "preprocessed_sha256": "28ece1f7bf2421285254076ff7f1aa94cc54e49bf8419a3246bb00e346efe627",
+    "release": "1",
+    "sha256": "7be7953246d82d47070057203430dd1c7ae4fb3c9aabcbf9ae9dbf966a9e6eff",
+    "summary": "Routing recognition and generation tools",
+    "url": "https://github.com/bbangert/routes",
+    "version": "2.5.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "bbangert/routes"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "pypi.io"
+    ]
+  }
+}

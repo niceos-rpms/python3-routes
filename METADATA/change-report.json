@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-routes",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.5.1-1",
+        "old": "2.5.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-routes",
+        "old": "python3-routes"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.5.1",
+        "old": "2.5.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "0001-switch-from-nose-to-pytest.patch",
+        "Routes-2.5.1.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "7be7953246d82d47070057203430dd1c7ae4fb3c9aabcbf9ae9dbf966a9e6eff",
+      "exists_in_core": true,
+      "new_sha256": "7be7953246d82d47070057203430dd1c7ae4fb3c9aabcbf9ae9dbf966a9e6eff",
+      "old_lock_sha256": "7be7953246d82d47070057203430dd1c7ae4fb3c9aabcbf9ae9dbf966a9e6eff"
+    },
+    "spec_file": "python3-routes.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-routes",
+  "run_id": "20260427T175349Z"
+}
